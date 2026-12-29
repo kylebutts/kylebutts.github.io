@@ -2,3 +2,7 @@
 # GitHub Pages at kylebutts.github.io/recipes/. Proxy it under /recipes/ so it
 # keeps the kylebutts.com origin without moving the recipes repo into this one.
 /recipes/*     https://kylebutts.github.io/recipes/:splat    200
+
+# Brew Timer builds its assets under /brew/ in a separate Netlify project.
+/brew          https://kylebutts-brew.netlify.app/brew/          200
+/brew/*        https://kylebutts-brew.netlify.app/brew/:splat    200
